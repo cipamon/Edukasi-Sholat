@@ -1,1 +1,1 @@
-# Edukasi-Sholat
+# Edukasi Sholat
